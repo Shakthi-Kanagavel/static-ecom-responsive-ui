@@ -1,6 +1,6 @@
-#  Smart Home Automation System Using Android and IoT
+# Home Automation System Using IoT
 ## Project Overview
-The Smart Home Automation System is an IoT-based project that allows users to control home appliances remotely using an web application.
+The  Home Automation System is an IoT-based project that allows users to control home appliances remotely using an web application.
 The system connects an webapplication with an IoT controller (NodeMCU) to operate electrical devices such as lights, fans, and other appliances through wireless communication.
 ---
 ##  Objectives
